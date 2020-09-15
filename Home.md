@@ -1,1 +1,1 @@
-Welcome to the AzureWebhook wiki!
+Welcome to Azure
